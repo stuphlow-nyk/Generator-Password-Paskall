@@ -1,2 +1,3 @@
-# <Paskall>
-Create your own 100% secure encrypted passwords and test if a handshake would break them.
+<p align="center">
+  <img src="ns.png" alt="NSLOOKUP Edited Screenshot" width="600">
+</p>
